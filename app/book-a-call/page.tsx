@@ -22,7 +22,7 @@ import {
 const benefits = [
   {
     icon: Calendar,
-    title: "30-Minute Blueprint",
+    title: "30-Minute Discovery",
     description: "Map your goals, identify quick wins, and see your roadmap"
   },
   {
@@ -50,30 +50,46 @@ export default function BookACallPage() {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setError(null);
 
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 2000));
-
-    setIsSubmitting(false);
-    setIsSubmitted(true);
-
-    // Reset form after 3 seconds
-    setTimeout(() => {
-      setIsSubmitted(false);
-      setFormData({
-        name: "",
-        email: "",
-        phone: "",
-        company: "",
-        teamSize: "",
-        message: "",
-        challenge: ""
+    try {
+      // Send to n8n webhook with mode: 'no-cors' to avoid CORS issues
+      const response = await fetch('https://nexark.app.n8n.cloud/webhook/8de74e38-7aeb-4b15-a058-d82989bb90b4', {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
       });
-    }, 3000);
+
+      // With no-cors mode, we can't check response status, so assume success
+      setIsSubmitting(false);
+      setIsSubmitted(true);
+
+      // Reset form after 3 seconds
+      setTimeout(() => {
+        setIsSubmitted(false);
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          company: "",
+          teamSize: "",
+          message: "",
+          challenge: ""
+        });
+      }, 3000);
+    } catch (err) {
+      console.error('Form submission error:', err);
+      setIsSubmitting(false);
+      setError('Something went wrong. Please try again or email us directly.');
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -101,7 +117,7 @@ export default function BookACallPage() {
               <div className="inline-flex items-center gap-2 bg-sage/10 px-5 py-2 rounded-full mb-6 border border-sage/20">
                 <Calendar className="w-4 h-4 text-sage" />
                 <span className="text-sm font-semibold text-sage uppercase tracking-wide">
-                  Book Your Blueprint Call
+                  Book Your Discovery Call
                 </span>
               </div>
             </motion.div>
@@ -336,6 +352,17 @@ export default function BookACallPage() {
                     </div>
                   </div>
 
+                  {/* Error Message */}
+                  {error && (
+                    <motion.div
+                      initial={{ opacity: 0, y: -10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-xl text-sm"
+                    >
+                      {error}
+                    </motion.div>
+                  )}
+
                   {/* Submit Button */}
                   <motion.button
                     type="submit"
@@ -352,7 +379,7 @@ export default function BookACallPage() {
                     ) : (
                       <>
                         <Send className="w-5 h-5" />
-                        <span>Book Your Blueprint Call</span>
+                        <span>Book Your Discovery Call</span>
                       </>
                     )}
                   </motion.button>

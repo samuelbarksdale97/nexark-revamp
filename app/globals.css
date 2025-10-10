@@ -84,3 +84,10 @@
 ::-webkit-scrollbar-thumb:hover {
   background-color: rgba(184, 164, 232, 0.5);
 }
+
+/* Section spacing */
+@layer components {
+  .section {
+    @apply py-20 md:py-32;
+  }
+}

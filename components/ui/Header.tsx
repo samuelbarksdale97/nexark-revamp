@@ -10,7 +10,6 @@ import { cn } from "@/lib/utils";
 const navItems = [
   { name: "Home", href: "/" },
   { name: "Solutions", href: "/solutions" },
-  { name: "Results", href: "/results" },
 ];
 
 export const Header: React.FC = () => {
