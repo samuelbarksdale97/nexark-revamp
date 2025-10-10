@@ -17,20 +17,20 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Nexark | AI Automation for Women-Owned Small Businesses",
+  title: "Nexark | AI Automation for Small Businesses",
   description:
     "Simple, reliable AI automations and growth systems for SMBs. Save 20+ hours/month, capture every lead, and grow with clarity. Book a free discovery call.",
   keywords: [
     "AI automation",
     "small business automation",
-    "women-owned business",
+    "SMB automation",
     "lead capture automation",
     "appointment booking",
     "no-code automation",
   ],
   authors: [{ name: "Nexark" }],
   openGraph: {
-    title: "Nexark | AI Automation for Women-Owned Small Businesses",
+    title: "Nexark | AI Automation for Small Businesses",
     description:
       "Simple, reliable AI automations and growth systems for SMBs. Save 20+ hours/month, capture every lead, and grow with clarity.",
     type: "website",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nexark | AI Automation for Women-Owned Small Businesses",
+    title: "Nexark | AI Automation for Small Businesses",
     description:
       "Simple, reliable AI automations and growth systems for SMBs. Save 20+ hours/month, capture every lead, and grow with clarity.",
   },

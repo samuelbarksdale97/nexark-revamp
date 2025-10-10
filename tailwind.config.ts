@@ -19,7 +19,7 @@ const config: Config = {
     },
     extend: {
       colors: {
-        // Women-optimized color palette
+        // Premium color palette
         cream: "#F8F7F4",
         espresso: "#2D2A26",
         periwinkle: "#B8A4E8",

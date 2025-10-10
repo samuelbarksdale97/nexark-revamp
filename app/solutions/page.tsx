@@ -376,7 +376,7 @@ export default function SolutionsPage() {
             >
               16 battle-tested modules to automate your marketing, sales, and ops—
               <br />
-              each designed for women-owned SMBs ready to scale.
+              each designed for SMBs ready to scale.
             </motion.p>
 
             <motion.div variants={fadeInUp}>

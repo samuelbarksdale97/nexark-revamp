@@ -15,16 +15,16 @@ export const Footer: React.FC = () => {
               Nexark
             </h3>
             <p className="text-sand mb-4 max-w-md">
-              Simple, reliable AI automations and growth systems for women-owned SMBs.
+              Simple, reliable AI automations and growth systems for SMBs.
               Clarity, growth, and peace of mind—delivered.
             </p>
             <div className="flex flex-col gap-2">
               <a
-                href="mailto:hello@nexark.com"
+                href="mailto:sbarksdale@nexark.ai"
                 className="flex items-center gap-2 text-sand hover:text-periwinkle transition-colors"
               >
                 <Mail size={18} />
-                <span>hello@nexark.com</span>
+                <span>sbarksdale@nexark.ai</span>
               </a>
               <a
                 href="tel:+1234567890"
