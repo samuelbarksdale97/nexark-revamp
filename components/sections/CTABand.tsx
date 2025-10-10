@@ -4,6 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Sparkles, TrendingUp, Users } from "lucide-react";
 
+
 export const CTABand: React.FC = () => {
   return (
     <section className="relative py-24 md:py-32 overflow-hidden">
