@@ -6,7 +6,7 @@ interface SectionProps {
   className?: string;
   containerClassName?: string;
   id?: string;
-  background?: "default" | "muted" | "accent";
+  background?: "default" | "muted" | "accent" | "gradient";
 }
 
 export const Section: React.FC<SectionProps> = ({
@@ -20,6 +20,7 @@ export const Section: React.FC<SectionProps> = ({
     default: "bg-cream",
     muted: "bg-blush",
     accent: "bg-white",
+    gradient: "bg-gradient-to-br from-periwinkle via-sage to-teal",
   };
 
   return (

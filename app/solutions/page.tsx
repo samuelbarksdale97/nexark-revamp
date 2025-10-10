@@ -420,7 +420,7 @@ export default function SolutionsPage() {
           initial="hidden"
           animate="visible"
         >
-          {filteredSolutions.map((solution, index) => {
+          {filteredSolutions.map((solution) => {
             const Icon = solution.icon;
             return (
               <motion.div

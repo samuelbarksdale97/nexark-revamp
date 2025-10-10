@@ -2,7 +2,6 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { GlowButton } from "@/components/ui/GlowButton";
 import { Sparkles, TrendingUp, Users } from "lucide-react";
 
 export const CTABand: React.FC = () => {

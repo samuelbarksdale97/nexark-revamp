@@ -59,7 +59,7 @@ export default function BookACallPage() {
 
     try {
       // Send to n8n webhook with mode: 'no-cors' to avoid CORS issues
-      const response = await fetch('https://nexark.app.n8n.cloud/webhook/8de74e38-7aeb-4b15-a058-d82989bb90b4', {
+      await fetch('https://nexark.app.n8n.cloud/webhook/8de74e38-7aeb-4b15-a058-d82989bb90b4', {
         method: 'POST',
         mode: 'no-cors',
         headers: {

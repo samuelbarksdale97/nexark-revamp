@@ -1,10 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import React from "react";
+import { motion } from "framer-motion";
 import { Section } from "@/components/ui/Section";
 import { PremiumCard } from "@/components/ui/PremiumCard";
-import { GradientText } from "@/components/ui/GradientText";
 import { Button } from "@/components/ui/Button";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 import {
@@ -201,8 +200,6 @@ const caseStudies: CaseStudy[] = [
 ];
 
 export default function ResultsPage() {
-  const [selectedStudy, setSelectedStudy] = useState<CaseStudy | null>(null);
-
   return (
     <main className="min-h-screen bg-cream">
       {/* Hero Section */}
@@ -270,7 +267,7 @@ export default function ResultsPage() {
               variants={fadeInUp}
               style={{ textShadow: "0 2px 10px rgba(0, 0, 0, 0.2)" }}
             >
-              These aren't hypothetical outcomes. They're real businesses that
+              These aren&apos;t hypothetical outcomes. They&apos;re real businesses that
               automated their way to predictable, compounding growth.
             </motion.p>
           </motion.div>
@@ -303,7 +300,7 @@ export default function ResultsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
           >
-            {caseStudies.map((study, index) => (
+            {caseStudies.map((study) => (
               <motion.div key={study.id} variants={fadeInUp}>
                 <PremiumCard
                   hoverEffect="lift"
@@ -512,7 +509,7 @@ export default function ResultsPage() {
               Ready to write your own success story?
             </h2>
             <p className="text-xl text-white/90 mb-10 leading-relaxed font-light">
-              Let's talk about where your business is now—and where it could be
+              Let&apos;s talk about where your business is now—and where it could be
               in 30 days.
             </p>
 

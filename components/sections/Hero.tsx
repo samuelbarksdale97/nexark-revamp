@@ -2,10 +2,8 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { GlowButton } from "@/components/ui/GlowButton";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { GradientText } from "@/components/ui/GradientText";
-import { Sparkles, TrendingUp, Clock, Zap } from "lucide-react";
 
 export const Hero: React.FC = () => {
   return (

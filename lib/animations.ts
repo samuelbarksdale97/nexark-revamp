@@ -1,42 +1,43 @@
 // Premium animation variants for Framer Motion
+import { Variants } from "framer-motion";
 
-export const fadeInUp = {
+export const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 30 },
   visible: {
     opacity: 1,
     y: 0,
     transition: {
       duration: 0.6,
-      ease: [0.4, 0, 0.2, 1],
+      ease: [0.4, 0, 0.2, 1] as const,
     },
   },
 };
 
-export const fadeInLeft = {
+export const fadeInLeft: Variants = {
   hidden: { opacity: 0, x: -30 },
   visible: {
     opacity: 1,
     x: 0,
     transition: {
       duration: 0.6,
-      ease: [0.4, 0, 0.2, 1],
+      ease: [0.4, 0, 0.2, 1] as const,
     },
   },
 };
 
-export const fadeInRight = {
+export const fadeInRight: Variants = {
   hidden: { opacity: 0, x: 30 },
   visible: {
     opacity: 1,
     x: 0,
     transition: {
       duration: 0.6,
-      ease: [0.4, 0, 0.2, 1],
+      ease: [0.4, 0, 0.2, 1] as const,
     },
   },
 };
 
-export const staggerContainer = {
+export const staggerContainer: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
@@ -47,18 +48,18 @@ export const staggerContainer = {
   },
 };
 
-export const scaleOnHover = {
+export const scaleOnHover: Variants = {
   rest: { scale: 1 },
   hover: {
     scale: 1.02,
     transition: {
       duration: 0.3,
-      ease: [0.4, 0, 0.2, 1],
+      ease: [0.4, 0, 0.2, 1] as const,
     },
   },
 };
 
-export const glowEffect = {
+export const glowEffect: Variants = {
   rest: {
     boxShadow: "0 10px 40px -10px rgba(184, 164, 232, 0.2)",
   },
@@ -66,7 +67,7 @@ export const glowEffect = {
     boxShadow: "0 20px 60px -10px rgba(184, 164, 232, 0.4), 0 0 0 1px rgba(184, 164, 232, 0.2)",
     transition: {
       duration: 0.3,
-      ease: [0.4, 0, 0.2, 1],
+      ease: [0.4, 0, 0.2, 1] as const,
     },
   },
 };
@@ -76,21 +77,21 @@ export const tilt3D = (x: number, y: number, intensity: number = 20) => ({
   rotateY: x / intensity,
   rotateX: -y / intensity,
   transition: {
-    type: "spring",
+    type: "spring" as const,
     stiffness: 300,
     damping: 20,
   },
 });
 
 // Number counter animation
-export const counterAnimation = {
+export const counterAnimation: Variants = {
   hidden: { opacity: 0, scale: 0.5 },
   visible: {
     opacity: 1,
     scale: 1,
     transition: {
       duration: 0.5,
-      ease: [0.4, 0, 0.2, 1],
+      ease: [0.4, 0, 0.2, 1] as const,
     },
   },
 };
@@ -107,14 +108,14 @@ export const pulseAnimation = {
 };
 
 // Slide and fade for sections
-export const slideInSection = {
+export const slideInSection: Variants = {
   hidden: { opacity: 0, y: 50 },
   visible: {
     opacity: 1,
     y: 0,
     transition: {
       duration: 0.8,
-      ease: [0.65, 0.05, 0.36, 1],
+      ease: [0.65, 0.05, 0.36, 1] as const,
     },
   },
 };
